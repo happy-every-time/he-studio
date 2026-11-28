@@ -4,13 +4,13 @@ const video_button = document.querySelector(".video_button");
 const music_button = document.querySelector(".music_button");
 const more_button = document.querySelector(".more_button");
 
-const top_ = document.querySelector(".top");
+const body = document.querySelector(".body");
 const picture = document.querySelector(".picture");
 const video = document.querySelector(".video");
 const music = document.querySelector(".music");
 
 top_button.addEventListener("click", () => {
-    top_.scrollIntoView({ behavior: "smooth", block: "start" });
+    body.scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
 picture_button.addEventListener("click", () => {
