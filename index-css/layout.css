@@ -1,10 +1,9 @@
 #layout {
-  display: grid;
-  height: 100vh;
-  grid-template-columns: 44px 1fr;
-  grid-template-rows: 1fr;
-  grid-template-areas:
-    "left main";
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 44px 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas: "left main";
 }
 
 #left {
@@ -14,7 +13,7 @@
     border-right-width: px;
     border-top-width: 0px;
     border-bottom-width: 0px;
-    border-color: #BBBBBB;
+    border-color: #bbbbbb;
 }
 
 #main {
