@@ -42,7 +42,7 @@ async function GetProjectsList() {
         let project = [];
         for (let i = 0; i < projects.length; i++) {
             SOURCES.push({
-                el: "#md-" + i,
+                el: ".md-" + i,
                 url:
                     "https://raw.githubusercontent.com/happy-every-time/" +
                     projects[i].split(" ")[0] +
@@ -50,18 +50,22 @@ async function GetProjectsList() {
             });
             projects_div.innerHTML +=
                 `\
-<div>
-    <h3>` +
+<hr />
+<div id="project">
+    <p id="project_name">` +
                 projects[i].split(" ")[1] +
-                `</h3>
+                `</p>
     <p id="information">` +
                 projects[i].split(" ")[2] +
                 `</p>
+    <a href="https://github.com/happy-every-time/` +
+                projects[i].split(" ")[0] +
+                `">Github</a>
     <details>
         <summary>README.md</summary>
-        <section id="md-` +
+        <section class="md-` +
                 String(i) +
-                `">
+                `" id="README">
             Loading from github
         </section>
     </details>
