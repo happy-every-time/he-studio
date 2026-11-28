@@ -44,3 +44,5 @@ async function GetProjectsList() {
         console.error(error.message);
     }
 }
+
+GetProjectsList();
