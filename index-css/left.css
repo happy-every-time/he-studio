@@ -1,0 +1,18 @@
+#left_button {
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    height: 40px;
+    width: 40px;
+    background-color: #EEEEEE;
+}
+
+#left_button:hover {
+    background-color: #BBBBBB;
+}
+
+#left_img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}

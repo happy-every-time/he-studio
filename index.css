@@ -2,46 +2,7 @@
     background-color: #DDDDDD;
 }
 
-#title {
-    font-size: 50px;
-    text-align: center;
-    margin: 0px;
-    border: 0px;
-    padding: 0px;
-}
-
-#layout {
-  display: grid;
-  height: 100vh;
-  grid-template-columns: 40px 1fr;
-  grid-template-rows: 1fr;
-  grid-template-areas:
-    "left main";
-}
-
-#left_button {
-    margin: 0px;
-    border: 0px;
-    padding: 0px;
-    height: 40px;
-    width: 40px;
-    background-color: #EEEEEE;
-}
-
-#left_button:hover {
-    background-color: #BBBBBB;
-}
-
-#left_img {
-    height: 40px;
-    width: 40px;
-    object-fit: contain;
-}
-
-#left {
-    grid-area: left;
-}
-
-#main {
-    grid-area: main;
+#information {
+    font-size: 15px;
+    color: #888888;
 }

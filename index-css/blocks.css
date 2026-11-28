@@ -1,0 +1,35 @@
+#top {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #BBBBBB;
+}
+
+#picture {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #BBBBBB;
+}
+
+#video {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #BBBBBB;
+}
+
+#music {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #BBBBBB;
+}
