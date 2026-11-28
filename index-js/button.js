@@ -2,7 +2,7 @@ const top_button = document.querySelector(".top_button");
 const picture_button = document.querySelector(".picture_button");
 const video_button = document.querySelector(".video_button");
 const music_button = document.querySelector(".music_button");
-const more_button = document.querySelector(".music_button");
+const more_button = document.querySelector(".more_button");
 
 const top_ = document.querySelector(".top");
 const picture = document.querySelector(".picture");
