@@ -2,12 +2,27 @@ h1,
 h2,
 h3,
 h4,
-h5,
-p {
+h5 {
     font-size: 50px;
     margin: 0px;
     border: 0px;
     padding: 0px;
+}
+
+p {
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    font-size: 20px;
+    color: black;
+}
+
+a {
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    font-size: 20px;
+    color: blue;
 }
 
 #h1 {
@@ -23,5 +38,9 @@ p {
     margin: 0px;
     border: 0px;
     padding: 0px;
+    margin-left: 10px;
+}
+
+#a {
     margin-left: 10px;
 }
