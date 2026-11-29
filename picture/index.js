@@ -63,7 +63,7 @@ async function GetPicturesList() {
                 `\
 <hr />
 <div id="picture">
-    <p id="picture_name">` +
+    <p id="picture-name">` +
                 pictures[i].split(" ")[1] +
                 `</p>
     <p id="information">` +

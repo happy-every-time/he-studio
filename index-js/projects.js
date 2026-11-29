@@ -18,7 +18,7 @@ async function GetProjectsList() {
             projects_div.innerHTML +=
                 `\
 <div id="project-item">
-    <p id="project_name">` +
+    <p id="project-name">` +
                 projects[i].split(" ")[1] +
                 `</p>
     <p id="information">` +
