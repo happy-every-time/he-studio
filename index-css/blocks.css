@@ -2,9 +2,13 @@
     border-style: solid;
     border-left-width: 0px;
     border-right-width: 0px;
-    border-top-width: 2px;
+    border-top-width: 4px;
     border-bottom-width: 2px;
     border-color: #bbbbbb;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 #picture {
@@ -14,6 +18,10 @@
     border-top-width: 2px;
     border-bottom-width: 2px;
     border-color: #bbbbbb;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 #video {
@@ -23,6 +31,10 @@
     border-top-width: 2px;
     border-bottom-width: 2px;
     border-color: #bbbbbb;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 #music {
@@ -32,4 +44,21 @@
     border-top-width: 2px;
     border-bottom-width: 2px;
     border-color: #bbbbbb;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#project {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #bbbbbb;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
 }

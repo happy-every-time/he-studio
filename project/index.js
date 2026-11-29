@@ -40,6 +40,7 @@ async function GetProjectsList() {
         projects = projects.split("\n");
         let SOURCES = [];
         let project = [];
+        projects_div.innerHTML = "";
         for (let i = 0; i < projects.length; i++) {
             SOURCES.push({
                 el: ".md-" + i,

@@ -13,19 +13,11 @@ async function GetProjectsList() {
 
         let projects = result;
         projects = projects.split("\n");
-        let SOURCES = [];
-        let project = [];
+        projects_div.innerHTML = "";
         for (let i = 0; i < projects.length; i++) {
-            SOURCES.push({
-                el: ".md-" + i,
-                url:
-                    "https://raw.githubusercontent.com/happy-every-time/" +
-                    projects[i].split(" ")[0] +
-                    "/main/README.md",
-            });
             projects_div.innerHTML +=
                 `\
-<div id="project">
+<div id="project-item">
     <p id="project_name">` +
                 projects[i].split(" ")[1] +
                 `</p>
@@ -36,10 +28,7 @@ async function GetProjectsList() {
                 projects[i].split(" ")[0] +
                 `">Github</a>
 </div>`;
-            project.push(projects[i].split(" "));
         }
-
-        loadAll(SOURCES);
     } catch (error) {
         console.error(error.message);
     }

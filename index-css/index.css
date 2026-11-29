@@ -1,8 +1,10 @@
 #body {
     background-color: #dddddd;
-}
-
-#information {
-    font-size: 15px;
-    color: #888888;
+    margin: 16px;
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 4px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-color: #bbbbbb;
 }
