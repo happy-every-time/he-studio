@@ -92,20 +92,15 @@ async function GetPicturesList() {
             Loading from github
         </section>
     </details>
-    <details open>
-        <summary>Download</summary>
-        <section>
-            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+    <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
                 `/4K.png" download>4K</a>
-            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+    <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
                 `/2K.png" download>2K</a>
-            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+    <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
                 `/1080P.png" download>1080P</a>
-        </section>
-    </details>
 </div>`;
             picture.push(pictures[i].split(" "));
         }
