@@ -69,15 +69,37 @@ async function GetPicturesList() {
     <p id="information">` +
                 pictures[i].split(" ")[2] +
                 `</p>
-    <a href="https://github.com/happy-every-time/` +
+    <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
-                `">Github</a>
-    <details>
+                `/` +
+                pictures[i].split(" ")[3] +
+                `" download>` +
+                pictures[i].split(" ")[3] +
+                `</a>
+    <br />
+    <img src="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+                pictures[i].split(" ")[0] +
+                `/4K.png" width="40%" height="40%" />
+    <details open>
         <summary>README.md</summary>
         <section class="md-` +
                 String(i) +
                 `" id="README">
             Loading from github
+        </section>
+    </details>
+    <details open>
+        <summary>Download</summary>
+        <section>
+            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+                pictures[i].split(" ")[0] +
+                `/4K.png" download>4K</a>
+            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+                pictures[i].split(" ")[0] +
+                `/2K.png" download>2K</a>
+            <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+                pictures[i].split(" ")[0] +
+                `/1080P.png" download>1080P</a>
         </section>
     </details>
 </div>`;
