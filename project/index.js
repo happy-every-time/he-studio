@@ -1,4 +1,14 @@
 const more_button = document.querySelector(".more_button");
+
+more_button.addEventListener("click", () => {
+    window.open(
+        "https://github.com/happy-every-time/he-studio",
+        "_blank",
+        "noopener,noreferrer",
+    );
+    return false;
+});
+
 const projects_div = document.querySelector(".projects");
 const mdIt = window.markdownit({
     html: false,
@@ -79,15 +89,6 @@ async function GetProjectsList() {
         console.error(error.message);
     }
 }
-
-more_button.addEventListener("click", () => {
-    window.open(
-        "https://github.com/happy-every-time/he-studio",
-        "_blank",
-        "noopener,noreferrer",
-    );
-    return false;
-});
 
 async function load({ el, url }) {
     const app = document.querySelector(el);
