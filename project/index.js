@@ -61,7 +61,7 @@ async function GetProjectsList() {
                 `</p>
     <a href="https://github.com/happy-every-time/` +
                 projects[i].split(" ")[0] +
-                `">Github</a>
+                `"target="_blank">Github</a>
     <details>
         <summary>README.md</summary>
         <section class="md-` +

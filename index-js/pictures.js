@@ -25,13 +25,9 @@ async function GetPicturesList() {
     <p id="information">` +
                 pictures[i].split(" ")[2] +
                 `</p>
-    <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
+    <a href="https://github.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
-                `/` +
-                pictures[i].split(" ")[3] +
-                `" download>` +
-                pictures[i].split(" ")[3] +
-                `</a>
+                `" target="_blank">Github</a>
     <br />
     <img src="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
