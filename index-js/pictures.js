@@ -31,7 +31,7 @@ async function GetPicturesList() {
     <br />
     <img src="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
                 pictures[i].split(" ")[0] +
-                `/4K.png" width="40%" height="40%" />
+                `/1080P.png" width="40%" height="40%" />
 </div>`;
             picture.push(pictures[i].split(" "));
         }
