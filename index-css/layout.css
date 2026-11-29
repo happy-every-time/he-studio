@@ -2,7 +2,7 @@
     grid-area: left;
     border-style: solid;
     border-left-width: 0px;
-    border-right-width: px;
+    border-right-width: 4px;
     border-top-width: 0px;
     border-bottom-width: 0px;
     border-color: #bbbbbb;
@@ -18,12 +18,15 @@ body {
     display: flex;
     height: 100vh;
     height: 100dvh;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 16px;
+    margin-bottom: 16px;
 }
 
 #left {
-    width: 44px;
+    width: 48px;
     flex-shrink: 0;
-    color: #e5e7eb;
     overflow-y: hidden;
     border-style: solid;
     border-left-width: 0px;
@@ -37,4 +40,16 @@ body {
     flex: 1;
     min-width: 0;
     overflow-y: auto;
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 4px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-color: #bbbbbb;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+#bottom {
+    height: 40px;
 }

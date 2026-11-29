@@ -18,9 +18,14 @@
         <link rel="stylesheet" type="text/css" href="/index-css/picture.css" />
     </head>
     <body id="body" class="body">
+        <div class="head"></div>
         <div id="layout">
             <aside id="left">
-                <button type="button" class="top_button" id="left_button">
+                <button
+                    type="button"
+                    class="top_button"
+                    id="left_button_active"
+                >
                     <img src="/static/top.png" id="left_img" />
                 </button>
                 <button type="button" class="picture_button" id="left_button">
@@ -36,7 +41,7 @@
                     <img src="/static/more.png" id="left_img" />
                 </button>
             </aside>
-            <main id="main">
+            <main id="main" class="main">
                 <div id="top" class="top">
                     <h1 id="h1">欢迎来到Flask He的工作室</h1>
                     <div>
@@ -87,11 +92,13 @@
                     </div>
                     <a href="/project">详细信息</a>
                 </div>
+                <div id="bottom"></div>
             </main>
         </div>
         <script src="/index-js/index.js"></script>
         <script src="/index-js/button.js"></script>
         <script src="/index-js/projects.js"></script>
         <script src="/index-js/pictures.js"></script>
+        <!-- <script src="/index-js/left.js"></script> -->
     </body>
 </html>
