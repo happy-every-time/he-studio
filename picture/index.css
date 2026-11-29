@@ -1,0 +1,23 @@
+#picture {
+    padding: 0px;
+    border: 0px;
+    margin-left: 20px;
+}
+
+#pictures {
+    padding: 0px;
+    border: 0px;
+    margin-left: 10px;
+    padding-top: 10px;
+}
+
+#picture_name {
+    font-size: 25px;
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+}
+
+#README {
+    margin-left: 50px;
+}
