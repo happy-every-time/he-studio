@@ -9,7 +9,7 @@ more_button.addEventListener("click", () => {
     return false;
 });
 
-const musics_div = document.querySelector(".musicss");
+const musics_div = document.querySelector(".musics");
 const mdIt = window.markdownit({
     html: false,
     linkify: true,
@@ -35,7 +35,7 @@ const mdIt = window.markdownit({
     },
 });
 
-async function GetmusicssList() {
+async function GetmusicsList() {
     url =
         "https://raw.githubusercontent.com/happy-every-time/he-studio/main/music/musics.txt";
     try {
@@ -57,16 +57,16 @@ async function GetmusicssList() {
                 url:
                     "https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/" +
                     musics[i] +
-                    "/main/README.md",
+                    "/README.md",
             });
             musics_div.innerHTML +=
                 `\
-<div id="picture">
-    <p id="picture-name">` +
+<div id="music">
+    <p id="music-name">` +
                 musics[i] +
                 `</p>
     <a href="https://raw.githubusercontent.com/happy-every-time/he-studio-external-files/main/` +
-                musics[i].split(" ")[0] +
+                musics[i] +
                 `/music.mp3" download>Music</a>
     <br />
     <details open>
@@ -108,4 +108,4 @@ async function loadAll(SOURCES) {
     await Promise.allSettled(SOURCES.map(load));
 }
 
-GetmusicssList();
+GetmusicsList();

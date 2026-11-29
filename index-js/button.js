@@ -3,18 +3,21 @@ const picture_button = document.querySelector(".picture_button");
 const video_button = document.querySelector(".video_button");
 const music_button = document.querySelector(".music_button");
 const more_button = document.querySelector(".more_button");
+const project_button = document.querySelector(".project_button");
 
 const head = document.querySelector(".head");
 const body = document.querySelector(".top");
 const picture = document.querySelector(".picture");
 const video = document.querySelector(".video");
 const music = document.querySelector(".music");
+const project = document.querySelector(".project");
 
 function setActive() {
     top_button.id = "left_button";
     picture_button.id = "left_button";
     video_button.id = "left_button";
     music_button.id = "left_button";
+    project_button.id = "left_button";
 }
 
 top_button.addEventListener("click", () => {
@@ -43,6 +46,13 @@ music_button.addEventListener("click", () => {
     head.scrollIntoView({ behavior: "smooth", block: "start" });
     setActive();
     music_button.id = "left_button_active";
+});
+
+project_button.addEventListener("click", () => {
+    project.scrollIntoView({ behavior: "smooth", block: "start" });
+    head.scrollIntoView({ behavior: "smooth", block: "start" });
+    setActive();
+    project_button.id = "left_button_active";
 });
 
 more_button.addEventListener("click", () => {

@@ -16,6 +16,7 @@
 
         <link rel="stylesheet" type="text/css" href="/index-css/project.css" />
         <link rel="stylesheet" type="text/css" href="/index-css/picture.css" />
+        <link rel="stylesheet" type="text/css" href="/index-css/music.css" />
     </head>
     <body id="body" class="body">
         <div class="head"></div>
@@ -36,6 +37,9 @@
                 </button>
                 <button type="button" class="music_button" id="left_button">
                     <img src="/static/music.png" id="left_img" />
+                </button>
+                <button type="button" class="project_button" id="left_button">
+                    <img src="/static/project.png" id="left_img" />
                 </button>
                 <button type="button" class="more_button" id="left_button">
                     <img src="/static/more.png" id="left_img" />
@@ -83,6 +87,9 @@
                 </div>
                 <div id="music" class="music">
                     <h2 id="h2">音乐</h2>
+                    <div class="musics" id="musics">
+                        <p>Loading from Github</p>
+                    </div>
                     <a href="/music">详细信息</a>
                 </div>
                 <div id="project" class="project">
@@ -99,6 +106,7 @@
         <script src="/index-js/button.js"></script>
         <script src="/index-js/projects.js"></script>
         <script src="/index-js/pictures.js"></script>
+        <script src="/index-js/musics.js"></script>
         <!-- <script src="/index-js/left.js"></script> -->
     </body>
 </html>

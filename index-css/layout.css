@@ -51,5 +51,11 @@ body {
 }
 
 #bottom {
+    border-style: solid;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 2px;
+    border-bottom-width: 0px;
+    border-color: #bbbbbb;
     height: 40px;
 }
